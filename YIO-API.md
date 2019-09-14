@@ -38,4 +38,4 @@ or
 After successful authentication the client is flagged to be able to communicate with the API.
 
 ### Messages
-When a message arrives from a flagged client, it get's emitted via the `messageReceived` signal. You can connect to this signal from QML or C++ to further process the message.
+When a message arrives from a flagged client, it gets emitted via the `messageReceived` signal. You can connect to this signal from QML or C++ to further process the message.
