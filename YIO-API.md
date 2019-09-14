@@ -2,7 +2,7 @@ There's a websocket based API for communicating with the remote, running on port
 
 Messages are sent in JSON format.
 
-### Accessing the API
+### Using the API
 You can access the API from the QML side:
 
 `api.start();`
