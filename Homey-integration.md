@@ -1,3 +1,11 @@
+## How to install
+...
+
+
+## Supported entities
+* light
+
+
 ## Configuration
 
 Configuration in `config.json`:
