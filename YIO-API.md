@@ -1,6 +1,6 @@
 There's a websocket based API for communicating with the remote, running on port 946(YIO). Mainly used by the web configurator tool and the YIO Dock. 
 
-The API automatically starts on power up and is always running in the background. The API stopped before wifi is turned off and started after wifi is turned on.
+The API automatically starts on power up and is always running in the background. The API is stopped, before wifi is turned off and started, after wifi is turned on.
 
 Messages are sent in JSON format.
 
